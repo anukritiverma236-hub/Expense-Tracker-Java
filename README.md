@@ -6,6 +6,10 @@ A desktop-based expense tracking application developed using Java Swing. It prov
 
 ![Java Expense Tracker](ExpenseTracker.png)
 
+### Expense Summary
+
+![Expense Summary](Expenses.png)
+
 ## Features
 
 - Add food and travel expenses.
