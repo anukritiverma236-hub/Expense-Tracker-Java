@@ -337,7 +337,7 @@ class ExpenseTrackerGUI extends JFrame {
 }
 
 /* ===================== MAIN ===================== */
-class Main {
+public class ExpenseTracker {
     public static void main(String[] args) {
         try {
             UIManager.setLookAndFeel(UIManager.getSystemLookAndFeelClassName());
