@@ -33,21 +33,47 @@ A desktop-based expense tracking application developed using Java Swing. It prov
 
 ### Prerequisites
 
-- Java Development Kit (JDK) installed.
-- Visual Studio Code or another Java-compatible IDE.
+- [Java Development Kit (JDK)](https://www.oracle.com/java/technologies/downloads/) installed.
+- [Visual Studio Code](https://code.visualstudio.com/) installed.
+- **Extension Pack for Java** installed in VS Code.
+- Git installed (for cloning the repository).
 
-### Instructions
+### Option 1: Clone Using Git (Recommended)
 
-1. Clone the repository:
+1. Open a terminal or command prompt.
+2. Clone the repository:
 
    ```bash
    git clone https://github.com/anukritiverma236-hub/Expense-Tracker-Java.git
    ```
 
-2. Open the project folder in your IDE.
-3. Open the Java source file.
-4. Compile and run the application using the main class.
+3. Navigate to the project directory:
 
+   ```bash
+   cd Expense-Tracker-Java
+   ```
+
+4. Open the project in VS Code:
+
+   ```bash
+   code .
+   ```
+
+### Option 2: Download ZIP
+
+1. Open the [GitHub repository](https://github.com/anukritiverma236-hub/Expense-Tracker-Java).
+2. Click **Code → Download ZIP**.
+3. Extract the downloaded ZIP file.
+4. Open VS Code.
+5. Select **File → Open Folder** and choose the extracted `Expense-Tracker-Java` folder.
+
+### Run the Application
+
+1. Open `ExpenseTracker.java` from the VS Code Explorer panel.
+2. Ensure that VS Code is configured to use the installed JDK.
+3. Click **Run** above the `main()` method to compile and execute the application.
+
+The Expense Tracker application will launch in a desktop window.
 ## Data Storage
 
 Expense records can be manually saved to a local text file using the **Save to File** button. Users can select individual records and remove them using the **Delete Selected** button.
